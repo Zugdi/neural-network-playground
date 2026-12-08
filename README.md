@@ -2,6 +2,8 @@
 
 An interactive neural-network learning lab built from scratch with pure Python and Tkinter.
 
+![Neural Network Playground Screenshot](screenshot.PNG)
+
 ## Features
 
 - **Four datasets:** XOR, AND, OR and NAND
